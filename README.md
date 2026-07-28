@@ -109,7 +109,7 @@ Backup Completed
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/automatic-backup-utility.git
+git clone https://github.com/aditirajput18/Automatic-Backup-Utility.git
 
 cd automatic-backup-utility
 ```
@@ -280,14 +280,6 @@ Detailed documentation is available in the **docs/** directory.
 * GitHub Actions CI/CD
 * ShellCheck integration
 * Backup statistics dashboard
-
----
-
-# 🤝 Contributing
-
-Contributions are welcome!
-
-Please read **CONTRIBUTING.md** before submitting issues or pull requests.
 
 ---
 
