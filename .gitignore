@@ -1,0 +1,9 @@
+logs/*.log
+backups/*
+!backups/.gitkeep
+
+.env
+
+*.swp
+
+*.tmp

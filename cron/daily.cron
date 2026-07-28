@@ -1,0 +1,6 @@
+# ============================================================
+# Daily Backup Job
+# Runs every day at 2:00 AM
+# ============================================================
+
+0 2 * * * /home/$USER/automatic-backup-utility/scripts/backup.sh >> /home/$USER/automatic-backup-utility/logs/cron.log 2>&1

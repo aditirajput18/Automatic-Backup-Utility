@@ -1,0 +1,5 @@
+# ============================================================
+# Hourly Backup Job
+# ============================================================
+
+0 * * * * /home/$USER/automatic-backup-utility/scripts/backup.sh >> /home/$USER/automatic-backup-utility/logs/cron.log 2>&1
